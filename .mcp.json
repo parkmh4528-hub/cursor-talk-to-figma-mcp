@@ -5,6 +5,10 @@
       "args": [
         "cursor-talk-to-figma-mcp@latest"
       ]
+    },
+    "Fusion": {
+      "type": "http",
+      "url": "http://127.0.0.1:27182/mcp"
     }
   }
 }

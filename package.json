@@ -29,6 +29,8 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.13.1",
+    "pdf-to-img": "^6.0.0",
+    "sharp": "^0.34.5",
     "uuid": "latest",
     "ws": "latest",
     "zod": "3.22.4"

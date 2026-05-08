@@ -1473,6 +1473,14 @@ async function setTextContent(params) {
 
     await setCharacters(node, text);
 
+    // Clear inherited list options (cloned text nodes carry over ordered/unordered numbering
+    // that prepends "1." etc. to the rendered output even when characters has no leading prefix).
+    if (typeof node.setRangeListOptions === "function" && node.characters.length > 0) {
+      try {
+        node.setRangeListOptions(0, node.characters.length, { type: "NONE" });
+      } catch (_listErr) {}
+    }
+
     return {
       id: node.id,
       name: node.name,
